@@ -3,10 +3,10 @@
 int main() {
 
     int zahlen[] = {4, 5, 9, 7, 2, 4, 8, 5, 7, 2, 1, 7, 2, 0, 1};
-    int gesucht[16] = {0};
+    int gesucht[10] = {0};
 
-    int i = 0; i < 16; i++;
-        for(int i = 0; i < sizeof(zahlen) / sizeof(int);) {
+    
+        for(int i = 0; i < sizeof(zahlen) / sizeof(int); i++) {
         int zahl = zahlen[i];
         gesucht[zahl]++;
                         
